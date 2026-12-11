@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Paleta do design "Tartaruga" em canais RGB (para as opacidades do Tailwind, ex.: bg-olive/10). */
+:root {
+  --c-bg: 245 241 228;
+  --c-bg-soft: 250 247 236;
+  --c-surface: 255 253 247;
+  --c-track: 233 228 210;
+  --c-line: 220 214 194;
+  --c-accent-soft: 140 150 96;
+  --c-accent: 95 107 52;
+  --c-muted: 85 90 69;
+  --c-text: 47 53 33;
+  --c-danger: 192 86 63;
+  --c-active: 63 74 38;
+  --c-highlight: 184 116 63;
+  --c-highlight-text: 154 91 44;
+  --c-strong: 63 74 38;
+  --c-on-strong: 245 241 228;
+  --c-on-strong-soft: 214 221 176;
+  --c-green-block: 228 232 204;
+  --c-green-text: 85 90 69;
+  --c-warm-block: 243 229 214;
+  --c-warm-text: 138 90 51;
+  --c-calm: 233 228 210;
+  --c-calm-text: 107 111 90;
+  --c-danger-bg: 246 225 218;
+  --c-danger-text: 158 62 42;
+
+  color-scheme: light;
+  font-family: "Manrope", system-ui, sans-serif;
+  color: rgb(var(--c-text));
+  background: rgb(var(--c-bg));
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root.dark {
+  --c-bg: 22 17 14;
+  --c-bg-soft: 28 22 18;
+  --c-surface: 34 26 21;
+  --c-track: 44 34 27;
+  --c-line: 58 46 37;
+  --c-accent-soft: 143 163 106;
+  --c-accent: 217 146 74;
+  --c-muted: 207 194 179;
+  --c-text: 244 236 226;
+  --c-danger: 226 107 90;
+  --c-active: 232 168 98;
+  --c-highlight: 216 211 106;
+  --c-highlight-text: 216 211 106;
+  --c-strong: 216 211 106;
+  --c-on-strong: 30 26 12;
+  --c-on-strong-soft: 74 69 32;
+  --c-green-block: 43 51 34;
+  --c-green-text: 196 205 178;
+  --c-warm-block: 58 40 24;
+  --c-warm-text: 227 196 162;
+  --c-calm: 42 35 64;
+  --c-calm-text: 201 193 224;
+  --c-danger-bg: 58 30 24;
+  --c-danger-text: 242 164 151;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100svh;
+  background: rgb(var(--c-bg));
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible {
+  outline: 3px solid rgb(var(--c-accent) / 0.55);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: 0;
+}
+
+p {
+  margin: 0;
+}
+
+/* O preenchimento automático do browser pinta os campos de amarelo; mantém as cores da app. */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: rgb(var(--c-text, 47 53 33));
+  box-shadow: 0 0 0 1000px rgb(var(--c-bg)) inset;
+  transition: background-color 9999s ease-out;
+}

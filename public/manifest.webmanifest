@@ -1,0 +1,17 @@
+{
+  "name": "Azeitona Assistant",
+  "short_name": "Azeitona",
+  "description": "Assistente pessoal para a agenda, as tarefas da casa e o dia a dia.",
+  "lang": "pt-PT",
+  "id": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#F5F1E4",
+  "background_color": "#F5F1E4",
+  "icons": [
+    { "src": "/icons/azeitona-icon-192-c.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/azeitona-icon-512-c.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/azeitona-maskable-192-c.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/azeitona-maskable-512-c.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
